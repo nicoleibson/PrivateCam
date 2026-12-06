@@ -1,0 +1,17 @@
+# Built application files
+*.apk
+*.aab
+
+# Files for the local build environment
+/local.properties
+/.gradle
+/gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio specific files
+.idea/
+*.iws
+*.iml
+
+# OS specific files
+.DS_Store
+Linux/UNIX
